@@ -1,6 +1,6 @@
 #!/bin/bash
 S1="abc"
-S2="490"
+S2="491"
 S3=$S1$S2
 if [[ -d ./$S3 ]]; then
     if [[ "$(uname)" == "Darwin" ]]; then
